@@ -1,9 +1,17 @@
 {
  "author": "Shubham0523",
  "since": "2026-12-01",
- "merged_count": 65,
- "open_count": 146,
+ "merged_count": 66,
+ "open_count": 149,
  "merged": [
+  {
+   "repo": "quarto-dev/quarto",
+   "number": 1290,
+   "title": "Recover when a project config file is deleted, restored or corrected",
+   "url": "https://github.com/quarto-dev/quarto/pull/1290",
+   "created_at": "2026-12-26T14:27:12Z",
+   "merged_at": "2027-01-02T18:44:49Z"
+  },
   {
    "repo": "copper-project/copper-rs",
    "number": 1946,
@@ -526,6 +534,38 @@
   }
  ],
  "open": [
+  {
+   "repo": "paper-instruments/paper-docx",
+   "number": 66,
+   "title": "Assigning Font.name now replaces theme font references",
+   "url": "https://github.com/paper-instruments/paper-docx/pull/66",
+   "created_at": "2027-01-02T18:49:07Z",
+   "merged_at": null
+  },
+  {
+   "repo": "fiber-ai/open-fiber",
+   "number": 27,
+   "title": "fix: import the corrected CSV column mapping, not the one validated first",
+   "url": "https://github.com/fiber-ai/open-fiber/pull/27",
+   "created_at": "2027-01-02T18:49:06Z",
+   "merged_at": null
+  },
+  {
+   "repo": "vibeflowing-inc/vibe_figma",
+   "number": 15,
+   "title": "Render boolean groups and regular polygons as SVG",
+   "url": "https://github.com/vibeflowing-inc/vibe_figma/pull/15",
+   "created_at": "2027-01-02T18:43:57Z",
+   "merged_at": null
+  },
+  {
+   "repo": "unlayer/react-image-editor",
+   "number": 112,
+   "title": "fix: reset back when the image prop reverts during a pending reset",
+   "url": "https://github.com/unlayer/react-image-editor/pull/112",
+   "created_at": "2027-01-02T18:43:45Z",
+   "merged_at": null
+  },
   {
    "repo": "hotgluexyz/target-salesforce-v3",
    "number": 92,
@@ -1191,14 +1231,6 @@
    "merged_at": null
   },
   {
-   "repo": "quarto-dev/quarto",
-   "number": 1290,
-   "title": "Recover when a project config file is deleted, restored or corrected",
-   "url": "https://github.com/quarto-dev/quarto/pull/1290",
-   "created_at": "2026-12-26T14:27:12Z",
-   "merged_at": null
-  },
-  {
    "repo": "datalab-to/omni_extract_bench",
    "number": 83,
    "title": "fix(scorer): match symbols like \u2122 and \u2103 with their typed form",
@@ -1695,5 +1727,5 @@
    "merged_at": null
   }
  ],
- "updated_at": "2027-01-02T16:59:52+00:00"
+ "updated_at": "2027-01-02T21:32:12+00:00"
 }

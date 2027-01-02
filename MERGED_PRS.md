@@ -4,10 +4,11 @@ Every fix made with Patch & Prove that another project's maintainers merged, new
 every 15 minutes. Back to the [README](README.md).
 
 <!-- merged-prs:start -->
-**65 pull requests merged by other companies' maintainers** (as of 2 January 2027; [see the live list on GitHub](https://github.com/pulls?q=is%3Apr+author%3AShubham0523+is%3Amerged+merged%3A%3E%3D2026-12-01)):
+**66 pull requests merged by other companies' maintainers** (as of 2 January 2027; [see the live list on GitHub](https://github.com/pulls?q=is%3Apr+author%3AShubham0523+is%3Amerged+merged%3A%3E%3D2026-12-01)):
 
 | Project | What was fixed |
 |---|---|
+| [quarto #1290](https://github.com/quarto-dev/quarto/pull/1290) | Recover when a project config file is deleted, restored or corrected |
 | [copper-rs #1946](https://github.com/copper-project/copper-rs/pull/1946) | cu_hesai: fix mirrored point clouds |
 | [copper-rs #1937](https://github.com/copper-project/copper-rs/pull/1937) | fix(cu_hesai): accept real XT32 packets and time each point correctly |
 | [automem #353](https://github.com/verygoodplugins/automem/pull/353) | fix(api): set updated_at to the current time on PATCH /memory |
